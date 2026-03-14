@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 33% 97%;
+    --foreground: 20 14% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 14% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14% 12%;
+    --primary: 16 85% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 30% 92%;
+    --secondary-foreground: 20 14% 20%;
+    --muted: 36 20% 93%;
+    --muted-foreground: 20 10% 48%;
+    --accent: 36 80% 58%;
+    --accent-foreground: 20 14% 12%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 36 20% 86%;
+    --input: 36 20% 86%;
+    --ring: 16 85% 48%;
+    --radius: 0.625rem;
+  }
+
+  .dark {
+    --background: 20 14% 8%;
+    --foreground: 36 20% 95%;
+    --card: 20 14% 11%;
+    --card-foreground: 36 20% 95%;
+    --popover: 20 14% 11%;
+    --popover-foreground: 36 20% 95%;
+    --primary: 16 85% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 14% 16%;
+    --secondary-foreground: 36 20% 85%;
+    --muted: 20 14% 16%;
+    --muted-foreground: 36 10% 55%;
+    --accent: 36 70% 50%;
+    --accent-foreground: 20 14% 8%;
+    --destructive: 0 62% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 20 14% 20%;
+    --input: 20 14% 20%;
+    --ring: 16 85% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+.ck-editor__editable {
+  min-height: 300px !important;
+  font-family: 'DM Sans', system-ui, sans-serif !important;
+}
+
+.ck-content h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.ck-content p {
+  margin-bottom: 0.75rem;
+  line-height: 1.7;
+}
+
+.recipe-content h1, .recipe-content h2, .recipe-content h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.recipe-content p {
+  margin-bottom: 0.75rem;
+  line-height: 1.75;
+}
+
+.recipe-content ul, .recipe-content ol {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.recipe-content ul {
+  list-style-type: disc;
+}
+
+.recipe-content ol {
+  list-style-type: decimal;
+}
+
+.recipe-content strong {
+  font-weight: 600;
+}
+
+.recipe-content blockquote {
+  border-left: 3px solid hsl(var(--primary));
+  padding-left: 1rem;
+  font-style: italic;
+  color: hsl(var(--muted-foreground));
+  margin: 1rem 0;
+}
